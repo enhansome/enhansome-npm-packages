@@ -1,6 +1,6 @@
 # awesome-npm-packages with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,644 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,902 | 🐛 101 | 📅 2026-09-02
 
 这个仓库主要是收集一些非常好用的 npm package，主要面向使用 Node 的开发者。欢迎 Star 或 Fork。如果你有任何想法，或者知道一些好用的 package，请猛戳 PR 或 Issues 一起参与完善。非常欢迎您的参与，请在参与之前阅读 [贡献指南](contributing.md) 以更好的协作。
 
@@ -26,122 +26,122 @@
 
 ## 工具库
 
-* [eslint-config-airbnb](https://github.com/airbnb/javascript) ⭐ 148,016 | 🐛 170 | 🌐 JavaScript | 📅 2026-04-16 - Airbnb JavaScript 代码风格的 ESLint 配置文件，包含 ECMAScript 6+ 和 React。
-* [eslint-config-airbnb-base](https://github.com/airbnb/javascript) ⭐ 148,016 | 🐛 170 | 🌐 JavaScript | 📅 2026-04-16 - Airbnb JavaScript 代码风格的 ESLint 配置文件，包含 ECMAScript 6+。
-* [axios](https://github.com/mzabriskie/axios) ⭐ 109,525 | 🐛 143 | 🌐 JavaScript | 📅 2026-12-02 - 能够同时用于浏览器端和 Node.js 端的基于 Promise 的 HTTP 客户端。
-* [socket.io](https://github.com/socketio/socket.io/) ⭐ 63,268 | 🐛 218 | 🌐 TypeScript | 📅 2026-12-01 - 这可能是史上最强大的 socket 实现库了。
-* [lodash](https://github.com/lodash/lodash) ⭐ 61,364 | 🐛 131 | 🌐 JavaScript | 📅 2026-10-01 -
+* [eslint-config-airbnb](https://github.com/airbnb/javascript) ⭐ 147,991 | 🐛 172 | 🌐 JavaScript | 📅 2026-04-16 - Airbnb JavaScript 代码风格的 ESLint 配置文件，包含 ECMAScript 6+ 和 React。
+* [eslint-config-airbnb-base](https://github.com/airbnb/javascript) ⭐ 147,991 | 🐛 172 | 🌐 JavaScript | 📅 2026-04-16 - Airbnb JavaScript 代码风格的 ESLint 配置文件，包含 ECMAScript 6+。
+* [axios](https://github.com/mzabriskie/axios) ⭐ 109,655 | 🐛 242 | 🌐 JavaScript | 📅 2027-01-02 - 能够同时用于浏览器端和 Node.js 端的基于 Promise 的 HTTP 客户端。
+* [socket.io](https://github.com/socketio/socket.io/) ⭐ 63,303 | 🐛 275 | 🌐 TypeScript | 📅 2026-12-18 - 这可能是史上最强大的 socket 实现库了。
+* [lodash](https://github.com/lodash/lodash) ⭐ 61,572 | 🐛 156 | 🌐 JavaScript | 📅 2027-01-01 -
   [![npm](https://img.shields.io/npm/dm/lodash.svg)](https://www.npmjs.com/package/lodash)
   [![npm](https://img.shields.io/npm/v/lodash.svg)](https://www.npmjs.com/package/lodash)
-  [![GitHub last commit](https://img.shields.io/github/last-commit/lodash/lodash.svg)](https://github.com/lodash/lodash) ⭐ 61,364 | 🐛 131 | 🌐 JavaScript | 📅 2026-10-01
+  [![GitHub last commit](https://img.shields.io/github/last-commit/lodash/lodash.svg)](https://github.com/lodash/lodash) ⭐ 61,572 | 🐛 156 | 🌐 JavaScript | 📅 2027-01-01
   具有一致接口、模块化、高性能等特性的现代化 JavaScript 工具库。
-* [moment](https://github.com/moment/moment) ⭐ 47,865 | 🐛 76 | 🌐 JavaScript | 📅 2026-10-08 - 这可能是功能最强大的时间、日期处理库了。
-* [marked](https://github.com/chjj/marked) ⭐ 37,341 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-30 - 又一个全功能的 Markdown 解析器。
-* [date-fns](https://github.com/date-fns/date-fns) ⭐ 36,658 | 🐛 1,183 | 🌐 TypeScript | 📅 2026-10-26 - 提供最全面、简单、一致的时间工具集，支持按需引入。
-* [cheerio](https://github.com/cheeriojs/cheerio) ⭐ 30,564 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-03 - 快速、灵活、针对服务端实现的 jQuery 核心 API 工具。
-* [sequelize](https://github.com/sequelize/sequelize) ⭐ 30,353 | 🐛 1,137 | 🌐 TypeScript | 📅 2026-12-01 - 简单易用、支持多 SQL 语言的 ORM 实现。
-* [eslint](https://github.com/eslint/eslint) ⭐ 27,669 | 🐛 162 | 🌐 JavaScript | 📅 2026-12-02 - 功能强大的 JavaScript 代码风格检查报告工具。
-* [mongoose](https://github.com/Automattic/mongoose) ⭐ 27,457 | 🐛 213 | 🌐 JavaScript | 📅 2026-12-03 - 基于异步环境的 MongoDB 对象模型设计库。
-* [underscore](https://github.com/jashkenas/underscore) ⭐ 27,288 | 🐛 53 | 🌐 JavaScript | 📅 2026-10-15 - 跟 lodash 类似，提供了一系列有用的辅助函数。
-* [nanoid](https://github.com/ai/nanoid) ⭐ 27,153 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-25 - 轻量级、安全、URL 友好的唯一字符串生成器。
-* [request](https://github.com/request/request) ⭐ 25,474 | 🐛 145 | 🌐 JavaScript | 📅 2024-08-14 - 简单、强大的 HTTP 请求库。
-* [ramda](https://github.com/ramda/ramda) ⭐ 24,057 | 🐛 183 | 🌐 JavaScript | 📅 2026-10-12 - 完全函数式编程思想实现的 Javascript 实用工具库。
-* [validator](https://github.com/chriso/validator.js) ⭐ 23,734 | 🐛 582 | 🌐 JavaScript | 📅 2026-09-11 - 字符串格式校验工具。
-* [passport](https://github.com/jaredhanson/passport) ⭐ 23,516 | 🐛 400 | 🌐 JavaScript | 📅 2024-08-16 - 强大的用户身份验证中间件。
-* [markdown-it](https://github.com/markdown-it/markdown-it) ⭐ 22,079 | 🐛 20 | 🌐 TypeScript | 📅 2026-10-23 - 快速、易扩展的 Markdown 解析器。
-* [bluebird](https://github.com/petkaantonov/bluebird) ⭐ 20,453 | 🐛 131 | 🌐 JavaScript | 📅 2024-11-07 - 高性能的 promise 全特性实现库。
-* [pino](https://github.com/pinojs/pino) ⭐ 18,328 | 🐛 173 | 🌐 JavaScript | 📅 2026-11-27 - 拥有极高性能的日志分类管理的工具。
-* [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) ⭐ 18,184 | 🐛 219 | 🌐 JavaScript | 📅 2026-06-25 - JsonWebToken 在 Node 中的实践方案。
-* [uuid](https://github.com/kelektiv/node-uuid) ⭐ 15,353 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-01 - 生成符合 RFC 规范的 UUID。
-* [ajv](https://github.com/epoberezkin/ajv) ⭐ 14,893 | 🐛 413 | 🌐 TypeScript | 📅 2026-09-06 - 性能极佳的 JSON Schema 验证工具。
-* [http-proxy](https://github.com/nodejitsu/node-http-proxy) ⭐ 14,116 | 🐛 618 | 🌐 JavaScript | 📅 2026-12-02 - 支持 websockets 的 HTTP 代理库。
-* [debug](https://github.com/visionmedia/debug) ⭐ 11,469 | 🐛 99 | 🌐 JavaScript | 📅 2026-10-14 - 轻量级的兼容 Node 和浏览器环境的 debug log 管理工具。
-* [connect](https://github.com/senchalabs/connect) ⭐ 9,863 | 🐛 14 | 🌐 JavaScript | 📅 2024-09-27 - 使用中间件机制的可扩展的 HTTP 服务框架。
-* [fs-extra](https://github.com/jprichardson/node-fs-extra) ⭐ 9,595 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-11 - 添加了很多原生 fs 模块中没有但实用的方法。
-* [kue](https://github.com/Automattic/kue) ⭐ 9,415 | 🐛 286 | 🌐 JavaScript | 📅 2024-02-12 - 基于 [redis](http://redis.io/) 实现的 消息队列服务。
-* [js-yaml](https://github.com/nodeca/js-yaml) ⭐ 6,639 | 🐛 10 | 🌐 TypeScript | 📅 2026-10-27 - 非常高效的 [YAML](http://en.wikipedia.org/wiki/YAML) 格式文件解析库。
+* [moment](https://github.com/moment/moment) ⭐ 47,838 | 🐛 81 | 🌐 JavaScript | 📅 2026-10-08 - 这可能是功能最强大的时间、日期处理库了。
+* [marked](https://github.com/chjj/marked) ⭐ 37,395 | 🐛 126 | 🌐 JavaScript | 📅 2027-01-02 - 又一个全功能的 Markdown 解析器。
+* [date-fns](https://github.com/date-fns/date-fns) ⭐ 36,681 | 🐛 1,405 | 🌐 TypeScript | 📅 2026-10-26 - 提供最全面、简单、一致的时间工具集，支持按需引入。
+* [cheerio](https://github.com/cheeriojs/cheerio) ⭐ 30,575 | 🐛 87 | 🌐 TypeScript | 📅 2027-01-02 - 快速、灵活、针对服务端实现的 jQuery 核心 API 工具。
+* [sequelize](https://github.com/sequelize/sequelize) ⭐ 30,378 | 🐛 1,192 | 🌐 TypeScript | 📅 2027-01-02 - 简单易用、支持多 SQL 语言的 ORM 实现。
+* [eslint](https://github.com/eslint/eslint) ⭐ 27,836 | 🐛 179 | 🌐 JavaScript | 📅 2027-01-02 - 功能强大的 JavaScript 代码风格检查报告工具。
+* [mongoose](https://github.com/Automattic/mongoose) ⭐ 27,438 | 🐛 345 | 🌐 JavaScript | 📅 2027-01-01 - 基于异步环境的 MongoDB 对象模型设计库。
+* [underscore](https://github.com/jashkenas/underscore) ⭐ 27,260 | 🐛 50 | 🌐 JavaScript | 📅 2027-01-01 - 跟 lodash 类似，提供了一系列有用的辅助函数。
+* [nanoid](https://github.com/ai/nanoid) ⭐ 27,147 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-16 - 轻量级、安全、URL 友好的唯一字符串生成器。
+* [request](https://github.com/request/request) ⭐ 25,457 | 🐛 147 | 🌐 JavaScript | 📅 2024-08-14 - 简单、强大的 HTTP 请求库。
+* [ramda](https://github.com/ramda/ramda) ⭐ 24,031 | 🐛 224 | 🌐 JavaScript | 📅 2027-01-01 - 完全函数式编程思想实现的 Javascript 实用工具库。
+* [validator](https://github.com/chriso/validator.js) ⭐ 23,728 | 🐛 640 | 🌐 JavaScript | 📅 2026-09-11 - 字符串格式校验工具。
+* [passport](https://github.com/jaredhanson/passport) ⭐ 23,505 | 🐛 401 | 🌐 JavaScript | 📅 2024-08-16 - 强大的用户身份验证中间件。
+* [markdown-it](https://github.com/markdown-it/markdown-it) ⭐ 22,105 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-30 - 快速、易扩展的 Markdown 解析器。
+* [bluebird](https://github.com/petkaantonov/bluebird) ⭐ 20,442 | 🐛 131 | 🌐 JavaScript | 📅 2024-11-07 - 高性能的 promise 全特性实现库。
+* [pino](https://github.com/pinojs/pino) ⭐ 18,343 | 🐛 192 | 🌐 JavaScript | 📅 2026-12-31 - 拥有极高性能的日志分类管理的工具。
+* [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) ⭐ 18,176 | 🐛 223 | 🌐 JavaScript | 📅 2026-06-25 - JsonWebToken 在 Node 中的实践方案。
+* [uuid](https://github.com/kelektiv/node-uuid) ⭐ 15,342 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-08 - 生成符合 RFC 规范的 UUID。
+* [ajv](https://github.com/epoberezkin/ajv) ⭐ 14,919 | 🐛 421 | 🌐 TypeScript | 📅 2027-01-02 - 性能极佳的 JSON Schema 验证工具。
+* [http-proxy](https://github.com/nodejitsu/node-http-proxy) ⭐ 14,111 | 🐛 619 | 🌐 JavaScript | 📅 2026-12-18 - 支持 websockets 的 HTTP 代理库。
+* [debug](https://github.com/visionmedia/debug) ⭐ 11,471 | 🐛 106 | 🌐 JavaScript | 📅 2026-10-14 - 轻量级的兼容 Node 和浏览器环境的 debug log 管理工具。
+* [connect](https://github.com/senchalabs/connect) ⭐ 9,857 | 🐛 14 | 🌐 JavaScript | 📅 2024-09-27 - 使用中间件机制的可扩展的 HTTP 服务框架。
+* [fs-extra](https://github.com/jprichardson/node-fs-extra) ⭐ 9,588 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-11 - 添加了很多原生 fs 模块中没有但实用的方法。
+* [kue](https://github.com/Automattic/kue) ⭐ 9,410 | 🐛 286 | 🌐 JavaScript | 📅 2024-02-12 - 基于 [redis](http://redis.io/) 实现的 消息队列服务。
+* [js-yaml](https://github.com/nodeca/js-yaml) ⭐ 6,644 | 🐛 4 | 🌐 TypeScript | 📅 2027-01-01 - 非常高效的 [YAML](http://en.wikipedia.org/wiki/YAML) 格式文件解析库。
 * [cross-env](https://github.com/kentcdodds/cross-env) ⚠️ Archived - 兼容多平台的环境变量设置和获取工具。
-* [config](https://github.com/lorenwest/node-config) ⭐ 6,435 | 🐛 21 | 🌐 JavaScript | 📅 2026-09-20 - Node 应用的配置文件统一管理工具。
-* [log4js](https://github.com/nomiddlename/log4js-node) ⭐ 5,825 | 🐛 99 | 🌐 JavaScript | 📅 2026-09-07 - 功能强大的日志管理工具，灵活适应多个环境。
-* [semver](https://github.com/npm/node-semver) ⭐ 5,484 | 🐛 93 | 🌐 JavaScript | 📅 2026-11-05 - semver 语义化版本号解析器。
-* [node-forge](https://github.com/digitalbazaar/forge) ⭐ 5,362 | 🐛 442 | 🌐 JavaScript | 📅 2026-11-23 - [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) 和其他各种加密方式的原生实现。
-* [csv](https://github.com/wdavidw/node-csv) ⭐ 4,291 | 🐛 90 | 🌐 JavaScript | 📅 2026-11-09 - 简洁而又功能强大的 CSV 格式解析器。
-* [nconf](https://github.com/indexzero/nconf) ⭐ 3,858 | 🐛 113 | 🌐 JavaScript | 📅 2026-07-25 - 通过解析配置文件、环境变量、命令行参数让你轻松进行配置数据分层处理。
-* [bcryptjs](https://github.com/dcodeIO/bcrypt.js) ⭐ 3,796 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-01 - 更好的 bcrypt 解决方案。
-* [opn](https://github.com/sindresorhus/opn) ⭐ 3,526 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-14 - 跨平台的打开指定文件或者网站的小工具。
-* [busboy](https://github.com/mscdex/busboy) ⭐ 3,003 | 🐛 42 | 🌐 JavaScript | 📅 2024-05-31 - 响应 HTML 表单数据的流解析器。
+* [config](https://github.com/lorenwest/node-config) ⭐ 6,434 | 🐛 24 | 🌐 JavaScript | 📅 2026-09-20 - Node 应用的配置文件统一管理工具。
+* [log4js](https://github.com/nomiddlename/log4js-node) ⭐ 5,818 | 🐛 101 | 🌐 JavaScript | 📅 2026-09-07 - 功能强大的日志管理工具，灵活适应多个环境。
+* [semver](https://github.com/npm/node-semver) ⭐ 5,493 | 🐛 118 | 🌐 JavaScript | 📅 2026-12-18 - semver 语义化版本号解析器。
+* [node-forge](https://github.com/digitalbazaar/forge) ⭐ 5,366 | 🐛 444 | 🌐 JavaScript | 📅 2026-12-30 - [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) 和其他各种加密方式的原生实现。
+* [csv](https://github.com/wdavidw/node-csv) ⭐ 4,295 | 🐛 131 | 🌐 JavaScript | 📅 2026-12-31 - 简洁而又功能强大的 CSV 格式解析器。
+* [nconf](https://github.com/indexzero/nconf) ⭐ 3,856 | 🐛 115 | 🌐 JavaScript | 📅 2026-12-11 - 通过解析配置文件、环境变量、命令行参数让你轻松进行配置数据分层处理。
+* [bcryptjs](https://github.com/dcodeIO/bcrypt.js) ⭐ 3,797 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-06 - 更好的 bcrypt 解决方案。
+* [opn](https://github.com/sindresorhus/opn) ⭐ 3,532 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-14 - 跨平台的打开指定文件或者网站的小工具。
+* [busboy](https://github.com/mscdex/busboy) ⭐ 3,004 | 🐛 42 | 🌐 JavaScript | 📅 2024-05-31 - 响应 HTML 表单数据的流解析器。
 * [tcomb](https://github.com/gcanti/tcomb) ⚠️ Archived - 兼容 Node 和浏览器环境的 Javascript 变量类型运行时检测工具。
-* [filesize](https://github.com/avoidwork/filesize.js) ⭐ 1,715 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 - 同样将文件大小格式的字符串转换成人类易读的字符串的工具。
-* [rabbit.js](https://github.com/squaremo/rabbit.js) ⭐ 1,511 | 🐛 45 | 🌐 JavaScript | 📅 2019-09-09 - 在 Node.JS 中使用 RabbitMQ 队列服务。
-* [mime-types](https://github.com/jshttp/mime-types) ⭐ 1,484 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-02 - 根据文件类型判断其 content-type。
-* [conf](https://github.com/sindresorhus/conf) ⭐ 1,408 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-12 - 让你非常容易的对应用或模块做配置处理。
-* [del](https://github.com/sindresorhus/del) ⭐ 1,348 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-08 - 删除指定的文件或目录。
-* [node-emoji](https://github.com/omnidan/node-emoji) ⭐ 1,344 | 🐛 19 | 🌐 TypeScript | 📅 2025-02-07 - ✨ 在 Node.js 环境中使用 emoji 表情。
-* [pretty-bytes](https://github.com/sindresorhus/pretty-bytes) ⭐ 1,320 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-26 - 将字节转换成人类易读的字符串，例如：1337 → 1.34 kB。
+* [filesize](https://github.com/avoidwork/filesize.js) ⭐ 1,714 | 🐛 2 | 🌐 JavaScript | 📅 2027-01-02 - 同样将文件大小格式的字符串转换成人类易读的字符串的工具。
+* [rabbit.js](https://github.com/squaremo/rabbit.js) ⭐ 1,508 | 🐛 45 | 🌐 JavaScript | 📅 2019-09-09 - 在 Node.JS 中使用 RabbitMQ 队列服务。
+* [mime-types](https://github.com/jshttp/mime-types) ⭐ 1,485 | 🐛 30 | 🌐 JavaScript | 📅 2026-06-02 - 根据文件类型判断其 content-type。
+* [conf](https://github.com/sindresorhus/conf) ⭐ 1,404 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-12 - 让你非常容易的对应用或模块做配置处理。
+* [del](https://github.com/sindresorhus/del) ⭐ 1,345 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-08 - 删除指定的文件或目录。
+* [node-emoji](https://github.com/omnidan/node-emoji) ⭐ 1,342 | 🐛 20 | 🌐 TypeScript | 📅 2025-02-07 - ✨ 在 Node.js 环境中使用 emoji 表情。
+* [pretty-bytes](https://github.com/sindresorhus/pretty-bytes) ⭐ 1,317 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-26 - 将字节转换成人类易读的字符串，例如：1337 → 1.34 kB。
 * [graceful-fs](https://github.com/isaacs/node-graceful-fs) ⭐ 1,302 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-12 - 文件系统模块的替代模块，优化了很多原生模块的不足。
 * [qr-image](https://github.com/alexeyten/qr-image) ⭐ 1,063 | 🐛 15 | 🌐 JavaScript | 📅 2024-02-23 - 二维码生成器。
-* [portfinder](https://github.com/indexzero/node-portfinder) ⭐ 901 | 🐛 5 | 🌐 JavaScript | 📅 2025-11-21 - 当端口冲突时快速获取一个可用端口。
-* [yauzl](https://github.com/thejoshwolfe/yauzl) ⭐ 834 | 🐛 15 | 🌐 JavaScript | 📅 2026-06-07 - 对文件进行解压（unzip）的工具。
-* [delay](https://github.com/sindresorhus/delay) ⭐ 626 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 在一定的时间内延迟执行 Promise。
-* [detect-port](https://github.com/node-modules/detect-port) ⭐ 395 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-24 - 端口检测器。
-* [recursive-readdir](https://github.com/jergason/recursive-readdir) ⭐ 342 | 🐛 24 | 🌐 JavaScript | 📅 2026-02-07 - 递归列出目录及其子目录中的所有文件，不会列出目录。
+* [portfinder](https://github.com/indexzero/node-portfinder) ⭐ 901 | 🐛 6 | 🌐 JavaScript | 📅 2025-11-21 - 当端口冲突时快速获取一个可用端口。
+* [yauzl](https://github.com/thejoshwolfe/yauzl) ⭐ 835 | 🐛 19 | 🌐 JavaScript | 📅 2026-06-07 - 对文件进行解压（unzip）的工具。
+* [delay](https://github.com/sindresorhus/delay) ⭐ 624 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 在一定的时间内延迟执行 Promise。
+* [detect-port](https://github.com/node-modules/detect-port) ⭐ 395 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-29 - 端口检测器。
+* [recursive-readdir](https://github.com/jergason/recursive-readdir) ⭐ 341 | 🐛 24 | 🌐 JavaScript | 📅 2026-02-07 - 递归列出目录及其子目录中的所有文件，不会列出目录。
 * [lockfile](https://github.com/npm/lockfile) ⚠️ Archived - 轻量级的添加文件锁的实用工具。
-* [hosted-git-info](https://github.com/npm/hosted-git-info) ⭐ 244 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-30 - 解析和转换 git host URL。
+* [hosted-git-info](https://github.com/npm/hosted-git-info) ⭐ 247 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-18 - 解析和转换 git host URL。
 * [md5-file](https://github.com/roryrjb/md5-file) ⭐ 214 | 🐛 2 | 🌐 JavaScript | 📅 2020-04-24 - 让你更轻松的计算文件的 MD5。
-* [eslint-friendly-formatter](https://github.com/royriojas/eslint-friendly-formatter) ⭐ 197 | 🐛 13 | 🌐 JavaScript | 📅 2024-09-17 - 以一种更加友好（指出文件和行号）的方式反馈 [eslint](https://github.com/eslint/eslint) ⭐ 27,669 | 🐛 162 | 🌐 JavaScript | 📅 2026-12-02 的错误。
-* [randomatic](https://github.com/jonschlinkert/randomatic) ⭐ 183 | 🐛 7 | 🌐 JavaScript | 📅 2023-07-28 - 随机字符串生成器。
-* [run-jxa](https://github.com/sindresorhus/run-jxa) ⭐ 157 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - 在 macOS 平台上通过 osascript 运行指定脚本。
-* [path-exists](https://github.com/sindresorhus/path-exists) ⭐ 156 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 检测指定的路径是否存在。
+* [eslint-friendly-formatter](https://github.com/royriojas/eslint-friendly-formatter) ⭐ 197 | 🐛 13 | 🌐 JavaScript | 📅 2024-09-17 - 以一种更加友好（指出文件和行号）的方式反馈 [eslint](https://github.com/eslint/eslint) ⭐ 27,836 | 🐛 179 | 🌐 JavaScript | 📅 2027-01-02 的错误。
+* [randomatic](https://github.com/jonschlinkert/randomatic) ⭐ 182 | 🐛 7 | 🌐 JavaScript | 📅 2023-07-28 - 随机字符串生成器。
+* [run-jxa](https://github.com/sindresorhus/run-jxa) ⭐ 158 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - 在 macOS 平台上通过 osascript 运行指定脚本。
+* [path-exists](https://github.com/sindresorhus/path-exists) ⭐ 157 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 检测指定的路径是否存在。
 * [dark-mode](https://github.com/sindresorhus/node-dark-mode) ⭐ 120 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - 控制 macOS 的夜间模式状态。
 * [mkdirp](https://github.com/substack/node-mkdirp) - Shell 命令 `mkdir -p` 的实现。
 
 ## 网络服务框架
 
-* [express](https://github.com/expressjs/express) ⭐ 69,813 | 🐛 269 | 🌐 JavaScript | 📅 2026-12-01 - 极简、灵活的 web 应用开发框架，提供了一系列强大的特性，帮助你创建各种Web 和移动设备应用。
-* [Meteor](https://github.com/meteor/meteor) ⭐ 44,787 | 🐛 436 | 🌐 JavaScript | 📅 2026-12-02 - 用来开发实时网页程序的前后端同构框架。
-* [fastify](https://github.com/fastify/fastify) ⭐ 37,488 | 🐛 220 | 🌐 JavaScript | 📅 2026-12-01 - 性能优先并开销极低的服务端框架。
-* [koa](https://github.com/koajs/koa) ⭐ 35,682 | 🐛 57 | 🌐 JavaScript | 📅 2026-12-02 - 由 express 原班人马打造的号称下一代的轻量级 web 应用开发框架。
-* [egg](https://github.com/eggjs/egg/) ⭐ 18,988 | 🐛 393 | 🌐 TypeScript | 📅 2026-11-17 - 阿里开源的为企业级框架和应用而生的服务端框架。
-* [hapi](https://github.com/hapijs/hapi) ⭐ 14,805 | 🐛 61 | 🌐 JavaScript | 📅 2026-11-25 - 简单易用、以配置为中心的 web 服务框架。
-* [restify](https://github.com/restify/node-restify) ⭐ 10,695 | 🐛 135 | 🌐 JavaScript | 📅 2026-10-23 - 专注于构建 REST API 服务的轻量级服务端框架。
-* [micro](https://github.com/zeit/micro) ⭐ 10,639 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-20 - 轻量级的微服务框架。
+* [express](https://github.com/expressjs/express) ⭐ 70,000 | 🐛 236 | 🌐 JavaScript | 📅 2026-12-29 - 极简、灵活的 web 应用开发框架，提供了一系列强大的特性，帮助你创建各种Web 和移动设备应用。
+* [Meteor](https://github.com/meteor/meteor) ⭐ 44,774 | 🐛 465 | 🌐 JavaScript | 📅 2026-12-30 - 用来开发实时网页程序的前后端同构框架。
+* [fastify](https://github.com/fastify/fastify) ⭐ 37,578 | 🐛 335 | 🌐 JavaScript | 📅 2027-01-01 - 性能优先并开销极低的服务端框架。
+* [koa](https://github.com/koajs/koa) ⭐ 35,733 | 🐛 54 | 🌐 TypeScript | 📅 2027-01-02 - 由 express 原班人马打造的号称下一代的轻量级 web 应用开发框架。
+* [egg](https://github.com/eggjs/egg/) ⭐ 18,980 | 🐛 391 | 🌐 TypeScript | 📅 2027-01-01 - 阿里开源的为企业级框架和应用而生的服务端框架。
+* [hapi](https://github.com/hapijs/hapi) ⭐ 14,802 | 🐛 65 | 🌐 JavaScript | 📅 2026-12-21 - 简单易用、以配置为中心的 web 服务框架。
+* [restify](https://github.com/restify/node-restify) ⭐ 10,695 | 🐛 136 | 🌐 JavaScript | 📅 2026-10-23 - 专注于构建 REST API 服务的轻量级服务端框架。
+* [micro](https://github.com/zeit/micro) ⭐ 10,631 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-20 - 轻量级的微服务框架。
 
 ## Express 中间件
 
-* [multer](https://github.com/expressjs/multer) ⭐ 12,092 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-01 - 响应 `multipart/form-data` 的中间件。
-* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,751 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 - 通过设置各种 HTTP 请求头，提高 Express 应用的安全性。
-* [morgan](https://github.com/expressjs/morgan) ⭐ 8,204 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-01 - Http 请求日志中间件。
-* [express-session](https://github.com/expressjs/session) ⭐ 6,358 | 🐛 105 | 🌐 JavaScript | 📅 2026-11-28 -  session 管理中间件。
-* [express-validator](https://github.com/ctavan/express-validator) ⭐ 6,229 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-29 - 依赖 validator 工具库实现的 express 验证中间件。
-* [cors](https://github.com/expressjs/cors) ⭐ 6,201 | 🐛 56 | 🌐 JavaScript | 📅 2026-06-02 - 用于启用 [CORS](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) 的中间件。
-* [body-parser](https://github.com/expressjs/body-parser) ⭐ 5,506 | 🐛 57 | 🌐 JavaScript | 📅 2026-12-01 - 解析请求体的中间件。
-* [connect-redis](https://github.com/tj/connect-redis) ⭐ 2,819 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-16 - Redis session 存储中间件。
-* [compression](https://github.com/expressjs/compression) ⭐ 2,810 | 🐛 31 | 🌐 JavaScript | 📅 2026-10-01 - 请求压缩中间件，支持 deflate、gzip 编码压缩。
+* [multer](https://github.com/expressjs/multer) ⭐ 12,097 | 🐛 182 | 🌐 JavaScript | 📅 2026-11-01 - 响应 `multipart/form-data` 的中间件。
+* [helmet](https://github.com/helmetjs/helmet) ⭐ 10,755 | 🐛 4 | 🌐 TypeScript | 📅 2027-01-01 - 通过设置各种 HTTP 请求头，提高 Express 应用的安全性。
+* [morgan](https://github.com/expressjs/morgan) ⭐ 8,202 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-01 - Http 请求日志中间件。
+* [express-session](https://github.com/expressjs/session) ⭐ 6,356 | 🐛 97 | 🌐 JavaScript | 📅 2027-01-01 -  session 管理中间件。
+* [express-validator](https://github.com/ctavan/express-validator) ⭐ 6,229 | 🐛 91 | 🌐 TypeScript | 📅 2026-12-22 - 依赖 validator 工具库实现的 express 验证中间件。
+* [cors](https://github.com/expressjs/cors) ⭐ 6,202 | 🐛 57 | 🌐 JavaScript | 📅 2026-06-02 - 用于启用 [CORS](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) 的中间件。
+* [body-parser](https://github.com/expressjs/body-parser) ⭐ 5,506 | 🐛 56 | 🌐 JavaScript | 📅 2027-01-01 - 解析请求体的中间件。
+* [connect-redis](https://github.com/tj/connect-redis) ⭐ 2,814 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-16 - Redis session 存储中间件。
+* [compression](https://github.com/expressjs/compression) ⭐ 2,808 | 🐛 32 | 🌐 JavaScript | 📅 2026-12-30 - 请求压缩中间件，支持 deflate、gzip 编码压缩。
 * [csurf](https://github.com/expressjs/csurf) ⚠️ Archived -  [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) 中间件。
-* [cookie-parser](https://github.com/expressjs/cookie-parser) ⭐ 2,037 | 🐛 34 | 🌐 JavaScript | 📅 2026-06-03 - 处理 Cookie 的中间件。
-* [serve-static](https://github.com/expressjs/serve-static) ⭐ 1,423 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-12 - 提供静态文件服务。
-* [cookie-session](https://github.com/expressjs/cookie-session) ⭐ 1,150 | 🐛 19 | 🌐 JavaScript | 📅 2026-08-05 - 基于 Cookie 实现 session 管理的中间件。
+* [cookie-parser](https://github.com/expressjs/cookie-parser) ⭐ 2,036 | 🐛 35 | 🌐 JavaScript | 📅 2026-06-03 - 处理 Cookie 的中间件。
+* [serve-static](https://github.com/expressjs/serve-static) ⭐ 1,426 | 🐛 28 | 🌐 JavaScript | 📅 2027-01-01 - 提供静态文件服务。
+* [cookie-session](https://github.com/expressjs/cookie-session) ⭐ 1,149 | 🐛 19 | 🌐 JavaScript | 📅 2026-08-05 - 基于 Cookie 实现 session 管理的中间件。
 * [vhost](https://github.com/expressjs/vhost) ⭐ 766 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-01 - 很方便的域名处理中间节。
 * [serve-favicon](https://github.com/expressjs/serve-favicon) ⭐ 627 | 🐛 8 | 🌐 JavaScript | 📅 2026-02-01 - favicon 服务中间节。
-* [response-time](https://github.com/expressjs/response-time) ⭐ 497 | 🐛 8 | 🌐 JavaScript | 📅 2026-06-03 - 记录请求响应时间的中间件。
-* [serve-index](https://github.com/expressjs/serve-index) ⭐ 450 | 🐛 43 | 🌐 JavaScript | 📅 2026-08-05 - 基于给定的路径渲染出目录列表。
-* [errorhandler](https://github.com/expressjs/errorhandler) ⭐ 425 | 🐛 6 | 🌐 JavaScript | 📅 2026-06-01 - 用于开发环境处理错误信息的中间件。
+* [response-time](https://github.com/expressjs/response-time) ⭐ 498 | 🐛 8 | 🌐 JavaScript | 📅 2026-06-03 - 记录请求响应时间的中间件。
+* [serve-index](https://github.com/expressjs/serve-index) ⭐ 451 | 🐛 44 | 🌐 JavaScript | 📅 2026-08-05 - 基于给定的路径渲染出目录列表。
+* [errorhandler](https://github.com/expressjs/errorhandler) ⭐ 424 | 🐛 8 | 🌐 JavaScript | 📅 2026-06-01 - 用于开发环境处理错误信息的中间件。
 * [connect-timeout](https://github.com/expressjs/timeout) ⭐ 318 | 🐛 19 | 🌐 JavaScript | 📅 2026-06-03 - 设置和管理请求超时时间的中间件。
 
 ## Koa 中间件
 
-* [koa-router](https://github.com/alexmingoia/koa-router) ⭐ 4,809 | 🐛 82 | 🌐 JavaScript | 📅 2026-02-28 - Express 风格的路由处理中间件。
+* [koa-router](https://github.com/alexmingoia/koa-router) ⭐ 4,805 | 🐛 82 | 🌐 JavaScript | 📅 2026-02-28 - Express 风格的路由处理中间件。
 * [koa-jwt](https://github.com/koajs/jwt) ⭐ 1,346 | 🐛 7 | 🌐 JavaScript | 📅 2024-09-10 - JSON Web Tokens 验证中间件。
-* [koa-bodyparser](https://github.com/koajs/bodyparser) ⭐ 1,324 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-03 - 请求体内容解析中间件。
-* [koa-static](https://github.com/koajs/static) ⭐ 1,149 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-23 - 静态文件服务中间件。
+* [koa-bodyparser](https://github.com/koajs/bodyparser) ⭐ 1,323 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-03 - 请求体内容解析中间件。
+* [koa-static](https://github.com/koajs/static) ⭐ 1,149 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-17 - 静态文件服务中间件。
 * [koa-session](https://github.com/koajs/session) ⭐ 909 | 🐛 58 | 🌐 TypeScript | 📅 2025-04-06 - 基于 cookie 的 session 中间件。
 * [koa-helmet](https://github.com/venables/koa-helmet) ⭐ 637 | 🐛 4 | 🌐 TypeScript | 📅 2026-04-10 - 通过设置各种 HTTP 请求头，提高 Koa 应用的安全性。
 * [koa-logger](https://github.com/koajs/logger) ⭐ 559 | 🐛 5 | 🌐 JavaScript | 📅 2025-06-13 - 开发环境的日志记录中间件。
 * [koa-ratelimit](https://github.com/koajs/ratelimit) ⭐ 492 | 🐛 1 | 🌐 JavaScript | 📅 2025-06-05 -请求频率限制中间件。
-* [koa-compress](https://github.com/koajs/compress) ⭐ 440 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-13 - 压缩中间件。
-* [koa-redis](https://github.com/koajs/koa-redis) ⭐ 352 | 🐛 14 | 🌐 JavaScript | 📅 2025-05-19 - 使用 Redis 持久化 session 的中间件。
+* [koa-compress](https://github.com/koajs/compress) ⭐ 440 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-29 - 压缩中间件。
+* [koa-redis](https://github.com/koajs/koa-redis) ⭐ 350 | 🐛 14 | 🌐 JavaScript | 📅 2025-05-19 - 使用 Redis 持久化 session 的中间件。
 * [koa-static-cache](https://github.com/koajs/static-cache) ⭐ 291 | 🐛 21 | 🌐 JavaScript | 📅 2025-04-10 - 静态文件缓存中间件。
-* [koa-csrf](https://github.com/koajs/csrf) ⭐ 265 | 🐛 0 | 🌐 JavaScript | 📅 2022-07-02 - CSRF tokens 中间件。
+* [koa-csrf](https://github.com/koajs/csrf) ⭐ 264 | 🐛 0 | 🌐 JavaScript | 📅 2022-07-02 - CSRF tokens 中间件。
 * [koa-multer](https://github.com/koa-modules/multer) ⭐ 262 | 🐛 11 | 🌐 JavaScript | 📅 2018-10-05 - 响应 `multipart/form-data` 的中间件。
 * [koa-favicon](https://github.com/koajs/favicon) ⭐ 105 | 🐛 2 | 🌐 JavaScript | 📅 2024-04-24 - favicon 服务中间件。
 * [koa-locales](https://github.com/koajs/locales) ⭐ 69 | 🐛 16 | 🌐 JavaScript | 📅 2026-02-03 - 实现多语言支持的中间件。
@@ -150,17 +150,17 @@
 
 ## 测试工具
 
-* [mocha](https://github.com/mochajs/mocha) ⭐ 22,908 | 🐛 254 | 🌐 JavaScript | 📅 2026-12-02 - 简单、灵活、强大的 Node.js 单元测试框架。
-* [ava](https://github.com/avajs/ava) ⭐ 20,822 | 🐛 59 | 🌐 JavaScript | 📅 2026-11-29 - 面向未来的 Javascript 单元测试框架。
-* [supertest](https://github.com/visionmedia/supertest) ⭐ 14,419 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-07 - 专注测试 HTTP 服务的一款非常强大的测试工具。
+* [mocha](https://github.com/mochajs/mocha) ⭐ 22,901 | 🐛 259 | 🌐 JavaScript | 📅 2027-01-01 - 简单、灵活、强大的 Node.js 单元测试框架。
+* [ava](https://github.com/avajs/ava) ⭐ 20,820 | 🐛 71 | 🌐 JavaScript | 📅 2027-01-02 - 面向未来的 Javascript 单元测试框架。
+* [supertest](https://github.com/visionmedia/supertest) ⭐ 14,416 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-05 - 专注测试 HTTP 服务的一款非常强大的测试工具。
 * [istanbul](https://github.com/gotwarlost/istanbul) ⚠️ Archived - 测试代码覆盖率检测工具。
-* [chai](https://github.com/chaijs/chai) ⭐ 8,264 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-30 - 兼容所有测试框架的跨平台 BDD / TDD 风格断言库，支持 Node.js 和浏览器。
-* [nyc](https://github.com/istanbuljs/nyc) ⭐ 5,761 | 🐛 206 | 🌐 JavaScript | 📅 2026-05-17 - 支持 [ava](https://github.com/avajs/ava) ⭐ 20,822 | 🐛 59 | 🌐 JavaScript | 📅 2026-11-29 的 [istanbul](https://github.com/gotwarlost/istanbul) ⚠️ Archived 风格测试代码覆盖率检测工具。
+* [chai](https://github.com/chaijs/chai) ⭐ 8,265 | 🐛 32 | 🌐 JavaScript | 📅 2027-01-01 - 兼容所有测试框架的跨平台 BDD / TDD 风格断言库，支持 Node.js 和浏览器。
+* [nyc](https://github.com/istanbuljs/nyc) ⭐ 5,756 | 🐛 207 | 🌐 JavaScript | 📅 2026-05-17 - 支持 [ava](https://github.com/avajs/ava) ⭐ 20,820 | 🐛 71 | 🌐 JavaScript | 📅 2027-01-02 的 [istanbul](https://github.com/gotwarlost/istanbul) ⚠️ Archived 风格测试代码覆盖率检测工具。
 * [rewire](https://github.com/jhnns/rewire) ⭐ 3,085 | 🐛 52 | 🌐 JavaScript | 📅 2025-12-11 - 对指定模块的私有成员进行单元测试。
-* [power-assert](https://github.com/power-assert-js/power-assert) ⭐ 2,805 | 🐛 43 | 🌐 JavaScript | 📅 2023-01-07 - 没有记忆成本的断言库，大多数情况只需使用`assert()`一个方法即可。
-* [expect.js](https://github.com/Automattic/expect.js) ⭐ 2,093 | 🐛 86 | 🌐 JavaScript | 📅 2023-01-14 - 基于 [should](https://github.com/shouldjs/should.js) ⚠️ Archived 的 BDD 风格断言库。
+* [power-assert](https://github.com/power-assert-js/power-assert) ⭐ 2,802 | 🐛 43 | 🌐 JavaScript | 📅 2023-01-07 - 没有记忆成本的断言库，大多数情况只需使用`assert()`一个方法即可。
+* [expect.js](https://github.com/Automattic/expect.js) ⭐ 2,092 | 🐛 86 | 🌐 JavaScript | 📅 2023-01-14 - 基于 [should](https://github.com/shouldjs/should.js) ⚠️ Archived 的 BDD 风格断言库。
 * [should](https://github.com/shouldjs/should.js) ⚠️ Archived - BDD 风格的断言库。
-* [mock-fs](https://github.com/tschaub/mock-fs) ⭐ 918 | 🐛 76 | 🌐 JavaScript | 📅 2026-03-01 - 通过复写 fs 原生模块在内存中达到 Mock 文件的目的。
+* [mock-fs](https://github.com/tschaub/mock-fs) ⭐ 915 | 🐛 77 | 🌐 JavaScript | 📅 2026-03-01 - 通过复写 fs 原生模块在内存中达到 Mock 文件的目的。
 * [mock-require](https://github.com/boblauer/mock-require) ⚠️ Archived - 轻松、直观的 Mock 任何你想要操作的模块。
 * [temp-write](https://github.com/sindresorhus/temp-write) ⭐ 109 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 将字符串 / buffer / stream 写入随机的临时文件中。
 * [tempfile](https://github.com/sindresorhus/tempfile) ⭐ 82 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 获取随机的临时文件路径。
@@ -168,64 +168,64 @@
 
 ## 命令行工具
 
-* [json-server](https://github.com/typicode/json-server) ⭐ 75,743 | 🐛 726 | 🌐 JavaScript | 📅 2026-11-28 - 零配置构建全能 REST API 风格的数据 Mock 服务器。
-* [pm2](https://github.com/Unitech/pm2) ⭐ 43,344 | 🐛 1,082 | 🌐 JavaScript | 📅 2026-12-02 - 强大的负载均衡和进程管理工具。
-* [yarn](https://github.com/yarnpkg/yarn) ⭐ 41,459 | 🐛 2,056 | 🌐 JavaScript | 📅 2026-05-12 - 快速、可靠和安全的依赖管理工具。
-* [lerna](https://github.com/lerna/lerna) ⭐ 36,031 | 🐛 317 | 🌐 TypeScript | 📅 2026-12-03 - 同时管理多个包的 Javascript 项目管理工具。
-* [eslint](https://github.com/eslint/eslint) ⭐ 27,669 | 🐛 162 | 🌐 JavaScript | 📅 2026-12-02 - Javascript 代码风格工具。
-* [nodemon](https://github.com/remy/nodemon) ⭐ 26,666 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-02 - 开发阶段的应用热重载工具。
-* [mjml](https://github.com/mjmlio/mjml) ⭐ 18,313 | 🐛 62 | 🌐 JavaScript | 📅 2026-12-02 - 轻松创建响应式邮件的命令行工具。
+* [json-server](https://github.com/typicode/json-server) ⭐ 75,749 | 🐛 746 | 🌐 JavaScript | 📅 2026-12-26 - 零配置构建全能 REST API 风格的数据 Mock 服务器。
+* [pm2](https://github.com/Unitech/pm2) ⭐ 43,348 | 🐛 1,103 | 🌐 JavaScript | 📅 2026-12-04 - 强大的负载均衡和进程管理工具。
+* [yarn](https://github.com/yarnpkg/yarn) ⭐ 41,441 | 🐛 2,057 | 🌐 JavaScript | 📅 2026-05-12 - 快速、可靠和安全的依赖管理工具。
+* [lerna](https://github.com/lerna/lerna) ⭐ 36,018 | 🐛 337 | 🌐 TypeScript | 📅 2027-01-02 - 同时管理多个包的 Javascript 项目管理工具。
+* [eslint](https://github.com/eslint/eslint) ⭐ 27,836 | 🐛 179 | 🌐 JavaScript | 📅 2027-01-02 - Javascript 代码风格工具。
+* [nodemon](https://github.com/remy/nodemon) ⭐ 26,650 | 🐛 15 | 🌐 HTML | 📅 2026-12-31 - 开发阶段的应用热重载工具。
+* [mjml](https://github.com/mjmlio/mjml) ⭐ 18,333 | 🐛 73 | 🌐 JavaScript | 📅 2026-12-29 - 轻松创建响应式邮件的命令行工具。
 * [npm](https://github.com/npm/npm) ⚠️ Archived - Node.js 包管理工具。
-* [commitizen](https://github.com/commitizen/cz-cli) ⭐ 17,505 | 🐛 188 | 🌐 JavaScript | 📅 2026-12-03 - 让你轻松写成符合社区建议的 commit 格式的交互式工具。
-* [coffee-script](https://github.com/jashkenas/coffeescript) ⭐ 16,594 | 🐛 99 | 🌐 CoffeeScript | 📅 2026-10-25 - 一种采用优雅的语法并编译到 JavaScript 的小语种。
-* [node-inspector](https://github.com/node-inspector/node-inspector) ⭐ 12,640 | 🐛 243 | 🌐 JavaScript | 📅 2018-02-08 - 基于 Blink 开发者工具的 Node.js 应用调试器。
+* [commitizen](https://github.com/commitizen/cz-cli) ⭐ 17,505 | 🐛 179 | 🌐 JavaScript | 📅 2026-12-28 - 让你轻松写成符合社区建议的 commit 格式的交互式工具。
+* [coffee-script](https://github.com/jashkenas/coffeescript) ⭐ 16,594 | 🐛 104 | 🌐 CoffeeScript | 📅 2026-10-25 - 一种采用优雅的语法并编译到 JavaScript 的小语种。
+* [node-inspector](https://github.com/node-inspector/node-inspector) ⭐ 12,630 | 🐛 243 | 🌐 JavaScript | 📅 2018-02-08 - 基于 Blink 开发者工具的 Node.js 应用调试器。
 * [nodeppt](https://github.com/ksky521/nodePPT) ⚠️ Archived - 功能强大的网页版演示库。
-* [serve](https://github.com/zeit/serve) ⭐ 9,919 | 🐛 154 | 🌐 TypeScript | 📅 2026-11-13 - 用于开发阶段的本地静态文件服务工具。
-* [gifify](https://github.com/vvo/gifify) ⭐ 6,329 | 🐛 26 | 🌐 JavaScript | 📅 2026-10-27 - 通过命令行将视频转换为 GIF 动态图片。
+* [serve](https://github.com/zeit/serve) ⭐ 9,924 | 🐛 159 | 🌐 TypeScript | 📅 2026-11-13 - 用于开发阶段的本地静态文件服务工具。
+* [gifify](https://github.com/vvo/gifify) ⭐ 6,334 | 🐛 26 | 🌐 JavaScript | 📅 2026-10-27 - 通过命令行将视频转换为 GIF 动态图片。
 * [carbon-now-cli](https://github.com/mixn/carbon-now-cli) ⭐ 6,034 | 🐛 8 | 🌐 TypeScript | 📅 2025-11-14 - 在终端使用 carbon.now\.sh 服务。
 * [font-spider](https://github.com/aui/font-spider) ⭐ 5,136 | 🐛 81 | 🌐 JavaScript | 📅 2022-12-30 - 智能 WebFont 压缩工具，它能自动分析出页面使用的 WebFont 并进行按需压缩。
-* [gitmoji-cli](https://github.com/carloscuesta/gitmoji-cli) ⭐ 4,827 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-01 - 在 commit 信息中使用 emojis 的交互式工具。
-* [nrm](https://github.com/Pana/nrm) ⭐ 3,013 | 🐛 33 | 🌐 TypeScript | 📅 2025-07-13 - 非常方便的 NPM 源管理工具。
-* [ngrok](https://github.com/bubenshchykov/ngrok) ⭐ 2,411 | 🐛 50 | 🌐 JavaScript | 📅 2025-06-19 - ngrok 2 的 Node 版。
-* [ionic](https://github.com/driftyco/ionic-cli) ⭐ 1,999 | 🐛 367 | 🌐 TypeScript | 📅 2026-07-10 - [Ionic](http://ionicframework.com/) 的命令行工具。
-* [express-generator](https://github.com/expressjs/generator) ⭐ 1,848 | 🐛 79 | 🌐 JavaScript | 📅 2026-03-02 - [Express](https://github.com/expressjs/express) ⭐ 69,813 | 🐛 269 | 🌐 JavaScript | 📅 2026-12-01 应用目录生成器。
-* [trash-cli](https://github.com/sindresorhus/trash-cli) ⭐ 1,420 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-18 - 移动文件至垃圾桶中，安心的删除文件。
-* [slush](https://github.com/slushjs/slush) ⭐ 1,222 | 🐛 17 | 🌐 JavaScript | 📅 2018-11-04 - 基于流的应用脚手架生成器。
-* [puer](https://github.com/leeluolee/puer) ⭐ 1,198 | 🐛 30 | 🌐 JavaScript | 📅 2020-06-24 - 具有 web 服务、自动重载、Mock 数据等多种功能的前端开发效率提升工具。
-* [koa-generator](https://github.com/17koa/koa-generator) ⭐ 964 | 🐛 18 | 🌐 JavaScript | 📅 2023-02-07 - [Koa](https://github.com/koajs/koa) ⭐ 35,682 | 🐛 57 | 🌐 JavaScript | 📅 2026-12-02 应用目录生成器。
+* [gitmoji-cli](https://github.com/carloscuesta/gitmoji-cli) ⭐ 4,829 | 🐛 29 | 🌐 JavaScript | 📅 2026-12-29 - 在 commit 信息中使用 emojis 的交互式工具。
+* [nrm](https://github.com/Pana/nrm) ⭐ 3,015 | 🐛 33 | 🌐 TypeScript | 📅 2025-07-13 - 非常方便的 NPM 源管理工具。
+* [ngrok](https://github.com/bubenshchykov/ngrok) ⭐ 2,407 | 🐛 50 | 🌐 JavaScript | 📅 2025-06-19 - ngrok 2 的 Node 版。
+* [ionic](https://github.com/driftyco/ionic-cli) ⭐ 2,000 | 🐛 367 | 🌐 TypeScript | 📅 2026-12-17 - [Ionic](http://ionicframework.com/) 的命令行工具。
+* [express-generator](https://github.com/expressjs/generator) ⭐ 1,848 | 🐛 79 | 🌐 JavaScript | 📅 2026-03-02 - [Express](https://github.com/expressjs/express) ⭐ 70,000 | 🐛 236 | 🌐 JavaScript | 📅 2026-12-29 应用目录生成器。
+* [trash-cli](https://github.com/sindresorhus/trash-cli) ⭐ 1,421 | 🐛 4 | 🌐 JavaScript | 📅 2026-09-18 - 移动文件至垃圾桶中，安心的删除文件。
+* [slush](https://github.com/slushjs/slush) ⭐ 1,220 | 🐛 17 | 🌐 JavaScript | 📅 2018-11-04 - 基于流的应用脚手架生成器。
+* [puer](https://github.com/leeluolee/puer) ⭐ 1,196 | 🐛 30 | 🌐 JavaScript | 📅 2020-06-24 - 具有 web 服务、自动重载、Mock 数据等多种功能的前端开发效率提升工具。
+* [koa-generator](https://github.com/17koa/koa-generator) ⭐ 962 | 🐛 18 | 🌐 JavaScript | 📅 2023-02-07 - [Koa](https://github.com/koajs/koa) ⭐ 35,733 | 🐛 54 | 🌐 TypeScript | 📅 2027-01-02 应用目录生成器。
 * [gitbook-cli](https://github.com/GitbookIO/gitbook-cli) ⚠️ Archived - GitBook 的命令行工具。
 * [fecs](https://github.com/ecomfe/fecs) ⭐ 637 | 🐛 56 | 🌐 JavaScript | 📅 2020-12-24 - 百度出品的前端代码风格工具。
-* [tldr](https://github.com/tldr-pages/tldr-node-client) ⭐ 462 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-30 - [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,353 | 🐛 319 | 🌐 Markdown | 📅 2026-12-03 的命令行工具。
+* [tldr](https://github.com/tldr-pages/tldr-node-client) ⭐ 462 | 🐛 38 | 🌐 JavaScript | 📅 2026-12-31 - [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,568 | 🐛 416 | 🌐 Markdown | 📅 2027-01-02 的命令行工具。
 * [npms-cli](https://github.com/npms-io/npms-cli) ⭐ 261 | 🐛 8 | 🌐 JavaScript | 📅 2023-11-29 - 命令行版的 npm package 搜索器。
 * [gh-pages-deploy](https://github.com/meandavejustice/gh-pages-deploy) ⭐ 208 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-10 - 通过读取 package.json 里的配置自动发布内容到 gh-pages
-* [hexo-cli](https://github.com/hexojs/hexo-cli) ⭐ 177 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-11 - 静态博客系统 Hexo 的命令行工具。
+* [hexo-cli](https://github.com/hexojs/hexo-cli) ⭐ 177 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-29 - 静态博客系统 Hexo 的命令行工具。
 * [placemat-cli](https://github.com/sqrthree/placemat) ⚠️ Archived - 开发阶段获取随机图片进行网站占位。
 * [decheck](https://github.com/egoist/decheck) ⭐ 9 | 🐛 1 | 🌐 JavaScript | 📅 2021-12-25 - 使用命令行查看一个 npm 模块的依赖项。
 
 ## 命令行开发工具库
 
-* [commander](https://github.com/tj/commander.js) ⭐ 28,480 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-02 - 开发命令行工具的完整解决方案。
-* [chalk](https://github.com/chalk/chalk) ⭐ 23,344 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-22 - 让你的终端字符变得丰富多彩、五颜六色。
-* [inquirer](https://github.com/sboudrias/Inquirer.js) ⭐ 21,643 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-02 - 提供了常见的几种交互式式命令行形式。
-* [shelljs](https://github.com/shelljs/shelljs) ⭐ 14,397 | 🐛 134 | 🌐 JavaScript | 📅 2026-10-25 - 执行 Unix shell 命令。
-* [chokidar](https://github.com/paulmillr/chokidar) ⭐ 12,281 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 - 更好的 fs.watch / fs.watchFile 替代方案。
-* [yargs](https://github.com/yargs/yargs) ⭐ 11,509 | 🐛 201 | 🌐 JavaScript | 📅 2026-11-30 - 轻松解析命令行参数。
-* [ora](https://github.com/sindresorhus/ora) ⭐ 9,780 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - 非常方便的实现终端 loading 动画效果。
-* [signale](https://github.com/klauscfhq/signale) ⭐ 9,169 | 🐛 39 | 🌐 JavaScript | 📅 2026-04-06 - 带有丰富的 loggers 并且 Hackable 的终端优雅输出工具。
-* [glob](https://github.com/isaacs/node-glob) ⭐ 8,715 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - 使用 shell 模式来匹配文件路径。
-* [execa](https://github.com/sindresorhus/execa) ⭐ 7,712 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-18 - 更好用的 `child_process` 替代方案。
-* [consola](https://github.com/nuxt/consola) ⭐ 7,420 | 🐛 112 | 🌐 TypeScript | 📅 2026-12-03 - 用于开发 CLI 应用的优雅输出工具。
-* [node-notifier](https://github.com/mikaelbr/node-notifier) ⭐ 5,847 | 🐛 13 | 🌐 TypeScript | 📅 2026-10-31 - 跨平台的发送系统原生通知的工具。
-* [ssh2](https://github.com/mscdex/ssh2) ⭐ 5,833 | 🐛 119 | 🌐 JavaScript | 📅 2026-11-29 - SSH2 的客户端和服务端实现方案。
-* [colors](https://github.com/Marak/colors.js) ⭐ 5,159 | 🐛 90 | 🌐 JavaScript | 📅 2026-10-21 - 又一个给控制台中的字符添加颜色和样式的工具库。
-* [caporal](https://github.com/mattallty/Caporal.js) ⭐ 3,443 | 🐛 28 | 🌐 TypeScript | 📅 2024-01-03 - 特性全面的开发命令行工具框架。
-* [progress](https://github.com/visionmedia/node-progress) ⭐ 2,986 | 🐛 71 | 🌐 JavaScript | 📅 2023-02-13 - 在终端实现的 ascii loading 效果，提供了丰富灵活的配置。
-* [clipboardy](https://github.com/sindresorhus/clipboardy) ⭐ 1,981 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - 提供跨平台级的剪贴板操作支持。
-* [update-notifier](https://github.com/yeoman/update-notifier) ⭐ 1,814 | 🐛 19 | 🌐 JavaScript | 📅 2026-07-25 - 以非侵入性的方式（使用子进程“异步”检测）检查全局的包是否需要更新并自动通知用户。
-* [boxen](https://github.com/sindresorhus/boxen) ⭐ 1,678 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-21 - 在终端中创建出盒子（矩形）。
-* [ip](https://github.com/indutny/node-ip) ⭐ 1,542 | 🐛 88 | 🌐 JavaScript | 📅 2024-08-20 - 提供了一些实用的 IP 相关的方法。可以获取 IP 地址、比较 IP地址和验证 IP 地址等。
-* [args](https://github.com/leo/args) ⭐ 462 | 🐛 40 | 🌐 JavaScript | 📅 2023-02-27 - 开发命令行工具一个轻量级解决方案。
-* [dargs](https://github.com/sindresorhus/dargs) ⭐ 187 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 将对象反向序列化为命令行参数形式的数组。
+* [commander](https://github.com/tj/commander.js) ⭐ 28,474 | 🐛 9 | 🌐 JavaScript | 📅 2027-01-01 - 开发命令行工具的完整解决方案。
+* [chalk](https://github.com/chalk/chalk) ⭐ 23,337 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-17 - 让你的终端字符变得丰富多彩、五颜六色。
+* [inquirer](https://github.com/sboudrias/Inquirer.js) ⭐ 21,652 | 🐛 10 | 🌐 TypeScript | 📅 2027-01-02 - 提供了常见的几种交互式式命令行形式。
+* [shelljs](https://github.com/shelljs/shelljs) ⭐ 14,393 | 🐛 131 | 🌐 JavaScript | 📅 2027-01-02 - 执行 Unix shell 命令。
+* [chokidar](https://github.com/paulmillr/chokidar) ⭐ 12,288 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-31 - 更好的 fs.watch / fs.watchFile 替代方案。
+* [yargs](https://github.com/yargs/yargs) ⭐ 11,506 | 🐛 171 | 🌐 JavaScript | 📅 2026-12-31 - 轻松解析命令行参数。
+* [ora](https://github.com/sindresorhus/ora) ⭐ 9,772 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - 非常方便的实现终端 loading 动画效果。
+* [signale](https://github.com/klauscfhq/signale) ⭐ 9,168 | 🐛 39 | 🌐 JavaScript | 📅 2026-04-06 - 带有丰富的 loggers 并且 Hackable 的终端优雅输出工具。
+* [glob](https://github.com/isaacs/node-glob) ⭐ 8,712 | 🐛 1 | 🌐 TypeScript | 📅 2027-01-01 - 使用 shell 模式来匹配文件路径。
+* [execa](https://github.com/sindresorhus/execa) ⭐ 7,735 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-18 - 更好用的 `child_process` 替代方案。
+* [consola](https://github.com/nuxt/consola) ⭐ 7,433 | 🐛 91 | 🌐 TypeScript | 📅 2026-12-28 - 用于开发 CLI 应用的优雅输出工具。
+* [node-notifier](https://github.com/mikaelbr/node-notifier) ⭐ 5,843 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-19 - 跨平台的发送系统原生通知的工具。
+* [ssh2](https://github.com/mscdex/ssh2) ⭐ 5,839 | 🐛 82 | 🌐 JavaScript | 📅 2026-12-25 - SSH2 的客户端和服务端实现方案。
+* [colors](https://github.com/Marak/colors.js) ⭐ 5,157 | 🐛 90 | 🌐 JavaScript | 📅 2026-10-21 - 又一个给控制台中的字符添加颜色和样式的工具库。
+* [caporal](https://github.com/mattallty/Caporal.js) ⭐ 3,442 | 🐛 28 | 🌐 TypeScript | 📅 2024-01-03 - 特性全面的开发命令行工具框架。
+* [progress](https://github.com/visionmedia/node-progress) ⭐ 2,984 | 🐛 71 | 🌐 JavaScript | 📅 2023-02-13 - 在终端实现的 ascii loading 效果，提供了丰富灵活的配置。
+* [clipboardy](https://github.com/sindresorhus/clipboardy) ⭐ 1,979 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-23 - 提供跨平台级的剪贴板操作支持。
+* [update-notifier](https://github.com/yeoman/update-notifier) ⭐ 1,815 | 🐛 19 | 🌐 JavaScript | 📅 2026-07-25 - 以非侵入性的方式（使用子进程“异步”检测）检查全局的包是否需要更新并自动通知用户。
+* [boxen](https://github.com/sindresorhus/boxen) ⭐ 1,676 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-21 - 在终端中创建出盒子（矩形）。
+* [ip](https://github.com/indutny/node-ip) ⭐ 1,540 | 🐛 89 | 🌐 JavaScript | 📅 2024-08-20 - 提供了一些实用的 IP 相关的方法。可以获取 IP 地址、比较 IP地址和验证 IP 地址等。
+* [args](https://github.com/leo/args) ⭐ 461 | 🐛 40 | 🌐 JavaScript | 📅 2023-02-27 - 开发命令行工具一个轻量级解决方案。
+* [dargs](https://github.com/sindresorhus/dargs) ⭐ 188 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 将对象反向序列化为命令行参数形式的数组。
 * [update-check](https://github.com/zeit/update-check) ⭐ 169 | 🐛 5 | 🌐 JavaScript | 📅 2024-06-10 - 通过暂时阻塞命令执行的“同步”方式检测全局的包是否需要更新。
 * [path-type](https://github.com/sindresorhus/path-type) ⭐ 82 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - 检测指定的路径是否是文件、目录的工具库。
 * [cliparoo](https://github.com/tj/node-cliparoo) ⭐ 62 | 🐛 1 | 🌐 JavaScript | 📅 2015-11-15 - 复制指定字符串到系统剪贴板。
@@ -234,76 +234,76 @@
 
 ## 前端 JS 库
 
-* [clipboard.js](https://github.com/zenorocha/clipboard.js) ⭐ 34,068 | 🐛 16 | 🌐 JavaScript | 📅 2026-02-12 - 这可能是最好用的复制到剪贴板的工具库了。
-* [rxjs](https://github.com/ReactiveX/RxJS) ⭐ 31,725 | 🐛 205 | 🌐 TypeScript | 📅 2026-11-19 - 大名鼎鼎的 Reactive 反应式编程的 JS 实现。
-* [g2](https://github.com/antvis/g2) ⭐ 12,679 | 🐛 174 | 🌐 TypeScript | 📅 2026-12-01 - 蚂蚁金服出品的数据可视化库。
+* [clipboard.js](https://github.com/zenorocha/clipboard.js) ⭐ 34,054 | 🐛 18 | 🌐 JavaScript | 📅 2026-02-12 - 这可能是最好用的复制到剪贴板的工具库了。
+* [rxjs](https://github.com/ReactiveX/RxJS) ⭐ 31,748 | 🐛 210 | 🌐 TypeScript | 📅 2026-12-29 - 大名鼎鼎的 Reactive 反应式编程的 JS 实现。
+* [g2](https://github.com/antvis/g2) ⭐ 12,699 | 🐛 197 | 🌐 TypeScript | 📅 2026-12-31 - 蚂蚁金服出品的数据可视化库。
 
 ## React 周边
 
-* [react](https://github.com/facebook/react) ⭐ 252,691 | 🐛 1,691 | 🌐 JavaScript | 📅 2026-12-02 - Facebook 开发的大名鼎鼎的构建用户界面的轻量级框架。
-* [react-dom](https://github.com/facebook/react) ⭐ 252,691 | 🐛 1,691 | 🌐 JavaScript | 📅 2026-12-02 - Facebook 开发的大名鼎鼎的构建用户界面的轻量级框架 React 的 DOM 端。
-* [redux](https://github.com/reactjs/redux) ⭐ 61,430 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-24 - 可预测的 JavaScript 应用程序的状态管理容器。
-* [react-router-dom](https://github.com/reacttraining/react-router) ⭐ 56,660 | 🐛 194 | 🌐 TypeScript | 📅 2026-12-01 - 为 [react](https://github.com/facebook/react) ⭐ 252,691 | 🐛 1,691 | 🌐 JavaScript | 📅 2026-12-02 而生的声明式路由库。
-* [react-router-config](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-config) ⭐ 56,660 | 🐛 194 | 🌐 TypeScript | 📅 2026-12-01 - React Router 的静态路由配置助手。
-* [react-router-redux](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux) ⭐ 56,660 | 🐛 194 | 🌐 TypeScript | 📅 2026-12-01 - 将你的应用状态和路由保持同步。
-* [react-redux](https://github.com/reactjs/react-redux) ⭐ 23,423 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - [Redux](https://github.com/reactjs/redux) ⭐ 61,430 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-24 官方实现的绑定至 React 库。
-* [redux-observable](https://github.com/redux-observable/redux-observable) ⭐ 7,803 | 🐛 54 | 🌐 TypeScript | 📅 2026-08-11 - 在 [redux](https://github.com/reactjs/redux) ⭐ 61,430 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-24 中使用 RxJS 的中间件。
-* [@reach/router](https://github.com/reach/router) ⭐ 6,812 | 🐛 172 | 🌐 JavaScript | 📅 2022-12-08 - React Router 原作者打造的另一款具有极简 API 的轻量级路由库。
+* [react](https://github.com/facebook/react) ⭐ 251,839 | 🐛 1,920 | 🌐 JavaScript | 📅 2026-12-31 - Facebook 开发的大名鼎鼎的构建用户界面的轻量级框架。
+* [react-dom](https://github.com/facebook/react) ⭐ 251,839 | 🐛 1,920 | 🌐 JavaScript | 📅 2026-12-31 - Facebook 开发的大名鼎鼎的构建用户界面的轻量级框架 React 的 DOM 端。
+* [redux](https://github.com/reactjs/redux) ⭐ 61,407 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-01 - 可预测的 JavaScript 应用程序的状态管理容器。
+* [react-router-dom](https://github.com/reacttraining/react-router) ⭐ 56,676 | 🐛 196 | 🌐 TypeScript | 📅 2026-12-30 - 为 [react](https://github.com/facebook/react) ⭐ 251,839 | 🐛 1,920 | 🌐 JavaScript | 📅 2026-12-31 而生的声明式路由库。
+* [react-router-config](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-config) ⭐ 56,676 | 🐛 196 | 🌐 TypeScript | 📅 2026-12-30 - React Router 的静态路由配置助手。
+* [react-router-redux](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-redux) ⭐ 56,676 | 🐛 196 | 🌐 TypeScript | 📅 2026-12-30 - 将你的应用状态和路由保持同步。
+* [react-redux](https://github.com/reactjs/react-redux) ⭐ 23,413 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-31 - [Redux](https://github.com/reactjs/redux) ⭐ 61,407 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-01 官方实现的绑定至 React 库。
+* [redux-observable](https://github.com/redux-observable/redux-observable) ⭐ 7,799 | 🐛 54 | 🌐 TypeScript | 📅 2026-08-11 - 在 [redux](https://github.com/reactjs/redux) ⭐ 61,407 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-01 中使用 RxJS 的中间件。
+* [@reach/router](https://github.com/reach/router) ⭐ 6,808 | 🐛 172 | 🌐 JavaScript | 📅 2022-12-08 - React Router 原作者打造的另一款具有极简 API 的轻量级路由库。
 
 ## Vue 周边
 
-* [vue](https://github.com/vuejs/vue) ⭐ 212,197 | 🐛 642 | 🌐 TypeScript | 📅 2024-10-10 - 构建 Web UI 的渐进式 JavaScript 框架。
-* [vuetify](https://github.com/vuetifyjs/vuetify) ⭐ 41,049 | 🐛 309 | 🌐 TypeScript | 📅 2026-12-03 - Material 设计风格的 UI 组件库。
-* [vue-cli](https://github.com/vuejs/vue-cli) ⭐ 29,479 | 🐛 1,067 | 🌐 JavaScript | 📅 2025-08-21 - Vue 项目脚手架。
+* [vue](https://github.com/vuejs/vue) ⭐ 210,495 | 🐛 638 | 🌐 TypeScript | 📅 2024-10-10 - 构建 Web UI 的渐进式 JavaScript 框架。
+* [vuetify](https://github.com/vuetifyjs/vuetify) ⭐ 41,065 | 🐛 273 | 🌐 TypeScript | 📅 2026-12-30 - Material 设计风格的 UI 组件库。
+* [vue-cli](https://github.com/vuejs/vue-cli) ⭐ 29,460 | 🐛 1,067 | 🌐 JavaScript | 📅 2025-08-21 - Vue 项目脚手架。
 
 ## webpack 周边
 
-* [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 - 目前为止最强大的 JS 模块加载器。
-* [webpack-bundle-analyzer](https://github.com/th0r/webpack-bundle-analyzer) ⭐ 12,656 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-16 - 非常实用的 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 构建分析器。
-* [react-hot-loader](https://github.com/gaearon/react-hot-loader) ⭐ 12,146 | 🐛 463 | 🌐 JavaScript | 📅 2023-02-10 - React 组件热重载插件。
-* [html-webpack-plugin](https://github.com/jantimon/html-webpack-plugin) ⭐ 10,720 | 🐛 49 | 🌐 JavaScript | 📅 2026-09-07 - 自动创建 HTMl 文件供 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 打包使用。
-* [css-loader](https://github.com/webpack-contrib/css-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的 CSS 加载器。
+* [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 - 目前为止最强大的 JS 模块加载器。
+* [webpack-bundle-analyzer](https://github.com/th0r/webpack-bundle-analyzer) ⭐ 12,655 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-17 - 非常实用的 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 构建分析器。
+* [react-hot-loader](https://github.com/gaearon/react-hot-loader) ⭐ 12,147 | 🐛 462 | 🌐 JavaScript | 📅 2023-02-10 - React 组件热重载插件。
+* [html-webpack-plugin](https://github.com/jantimon/html-webpack-plugin) ⭐ 10,709 | 🐛 17 | 🌐 JavaScript | 📅 2026-09-07 - 自动创建 HTMl 文件供 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 打包使用。
+* [css-loader](https://github.com/webpack-contrib/css-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的 CSS 加载器。
 * [extract-text-webpack-plugin](https://github.com/webpack-contrib/extract-text-webpack-plugin) ⚠️ Archived - 从文件中提取特定的内容。
-* [sass-loader](https://github.com/webpack-contrib/sass-loader) ⭐ 3,888 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-20 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的 Sass 加载器。
-* [copy-webpack-plugin](https://github.com/kevlened/copy-webpack-plugin) ⚠️ Archived - 在 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 中执行复制文件和文件夹的任务。
-* [webpack-merge](https://github.com/survivejs/webpack-merge) ⭐ 2,680 | 🐛 6 | 🌐 TypeScript | 📅 2024-07-12 - 合并多个 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 配置参数。
-* [webpack-dev-middleware](https://github.com/webpack/webpack-dev-middleware) ⭐ 2,508 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-02 - [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 开发服务器中间间。
-* [webpack-hot-middleware](https://github.com/glenjamin/webpack-hot-middleware) ⚠️ Archived - [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 热重载中间间。
-* [file-loader](https://github.com/webpack-contrib/file-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的文件加载器。
+* [sass-loader](https://github.com/webpack-contrib/sass-loader) ⭐ 3,886 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-22 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的 Sass 加载器。
+* [copy-webpack-plugin](https://github.com/kevlened/copy-webpack-plugin) ⚠️ Archived - 在 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 中执行复制文件和文件夹的任务。
+* [webpack-merge](https://github.com/survivejs/webpack-merge) ⭐ 2,676 | 🐛 7 | 🌐 TypeScript | 📅 2024-07-12 - 合并多个 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 配置参数。
+* [webpack-dev-middleware](https://github.com/webpack/webpack-dev-middleware) ⭐ 2,508 | 🐛 3 | 🌐 JavaScript | 📅 2027-01-02 - [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 开发服务器中间间。
+* [webpack-hot-middleware](https://github.com/glenjamin/webpack-hot-middleware) ⚠️ Archived - [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 热重载中间间。
+* [file-loader](https://github.com/webpack-contrib/file-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的文件加载器。
 * [style-loader](https://github.com/webpack-contrib/style-loader) ⚠️ Archived - 将 CSS 样式添加至 style 标签中。
-* [url-loader](https://github.com/webpack-contrib/url-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的静态资源 URL 服务加载器。
+* [url-loader](https://github.com/webpack-contrib/url-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的静态资源 URL 服务加载器。
 * [optimize-css-assets-webpack-plugin](https://github.com/NMFR/optimize-css-assets-webpack-plugin) ⭐ 1,130 | 🐛 41 | 🌐 JavaScript | 📅 2022-12-07 - CSS 静态资源压缩、最小化的插件。
 * [webpack-serve](https://github.com/webpack-contrib/webpack-serve) ⚠️ Archived - 精简、现代、灵活的 webpack 开发服务器。
-* [eslint-loader](https://github.com/MoOx/eslint-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的 eslint 加载器。
-* [less-loader](https://github.com/webpack-contrib/less-loader) ⭐ 962 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-20 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的 Less 加载器。
-* [friendly-errors-webpack-plugin](https://github.com/geowarin/friendly-errors-webpack-plugin) ⚠️ Archived - 非常好用的改善 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 的错误提醒插件。
-* [pug-loader](https://github.com/pugjs/pug-loader) ⭐ 424 | 🐛 50 | 🌐 JavaScript | 📅 2022-07-28 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的模板引擎 pug 加载器。
+* [eslint-loader](https://github.com/MoOx/eslint-loader) ⚠️ Archived - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的 eslint 加载器。
+* [less-loader](https://github.com/webpack-contrib/less-loader) ⭐ 961 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-18 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的 Less 加载器。
+* [friendly-errors-webpack-plugin](https://github.com/geowarin/friendly-errors-webpack-plugin) ⚠️ Archived - 非常好用的改善 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 的错误提醒插件。
+* [pug-loader](https://github.com/pugjs/pug-loader) ⭐ 423 | 🐛 50 | 🌐 JavaScript | 📅 2022-07-28 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的模板引擎 pug 加载器。
 
 ## babel 周边
 
-* [babel-core](https://github.com/babel/babel/tree/master/packages/babel-core) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - babel 核心实现。
-* [babel-preset-es2015](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - 编译 ES2015 的 babel 插件。
-* [babel-preset-react](https://github.com/babel/babel/tree/master/packages/babel-preset-react) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - 编译 React 的 babel 插件。
-* [babel-preset-stage-1](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-1) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - 编译 ES stage 1 阶段的 babel 插件。
-* [babel-preset-stage-2](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-2) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - 编译 ES stage 2 阶段的 babel 插件。
-* [babel-preset-stage-3](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-3) ⭐ 44,078 | 🐛 742 | 🌐 TypeScript | 📅 2026-12-03 - 编译 ES stage 3 阶段的 babel 插件。
-* [babel-loader](https://github.com/babel/babel-loader) ⭐ 4,832 | 🐛 67 | 🌐 JavaScript | 📅 2026-12-03 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,029 | 🐛 104 | 🌐 JavaScript | 📅 2026-12-03 服务的 babel 加载器。
+* [babel-core](https://github.com/babel/babel/tree/master/packages/babel-core) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - babel 核心实现。
+* [babel-preset-es2015](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - 编译 ES2015 的 babel 插件。
+* [babel-preset-react](https://github.com/babel/babel/tree/master/packages/babel-preset-react) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - 编译 React 的 babel 插件。
+* [babel-preset-stage-1](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-1) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - 编译 ES stage 1 阶段的 babel 插件。
+* [babel-preset-stage-2](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-2) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - 编译 ES stage 2 阶段的 babel 插件。
+* [babel-preset-stage-3](https://github.com/babel/babel/tree/master/packages/babel-preset-stage-3) ⭐ 44,105 | 🐛 744 | 🌐 TypeScript | 📅 2027-01-01 - 编译 ES stage 3 阶段的 babel 插件。
+* [babel-loader](https://github.com/babel/babel-loader) ⭐ 4,831 | 🐛 69 | 🌐 JavaScript | 📅 2026-12-05 - 为 [webpack](https://github.com/webpack/webpack) ⭐ 66,020 | 🐛 95 | 🌐 JavaScript | 📅 2027-01-02 服务的 babel 加载器。
 
 ## gulp 周边
 
-* [gulp](https://github.com/gulpjs/gulp) ⭐ 32,905 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-09 - 基于流的前端自动化构建工具。
-* [gulp-imagemin](https://github.com/sindresorhus/gulp-imagemin) ⭐ 1,901 | 🐛 23 | 🌐 JavaScript | 📅 2026-09-18 - 在 Gulp 中自动进行图片压缩。
-* [gulp-babel](https://github.com/babel/gulp-babel) ⭐ 1,305 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-05 - [Babel](https://babeljs.io/) 的 Gulp 插件。
+* [gulp](https://github.com/gulpjs/gulp) ⭐ 32,884 | 🐛 27 | 🌐 JavaScript | 📅 2027-01-01 - 基于流的前端自动化构建工具。
+* [gulp-imagemin](https://github.com/sindresorhus/gulp-imagemin) ⭐ 1,904 | 🐛 23 | 🌐 JavaScript | 📅 2026-09-18 - 在 Gulp 中自动进行图片压缩。
+* [gulp-babel](https://github.com/babel/gulp-babel) ⭐ 1,306 | 🐛 33 | 🌐 JavaScript | 📅 2026-12-22 - [Babel](https://babeljs.io/) 的 Gulp 插件。
 * [gulp-uglify](https://github.com/terinjokes/gulp-uglify) ⭐ 1,208 | 🐛 17 | 🌐 JavaScript | 📅 2021-06-23 - 使用 UglifyJS2 来压缩 JS 文件。
-* [gulp-postcss](https://github.com/postcss/gulp-postcss) ⭐ 762 | 🐛 6 | 🌐 JavaScript | 📅 2024-02-06 - 在 Gulp 中使用 [PostCSS](https://github.com/postcss/postcss) ⭐ 28,984 | 🐛 30 | 🌐 TypeScript | 📅 2026-12-01。
-* [gulp-changed](https://github.com/sindresorhus/gulp-changed) ⭐ 736 | 🐛 0 | 🌐 JavaScript | 📅 2025-10-07 - 通过比较源文件和生成文件来实现 Gulp 的增量编译。
+* [gulp-postcss](https://github.com/postcss/gulp-postcss) ⭐ 762 | 🐛 6 | 🌐 JavaScript | 📅 2024-02-06 - 在 Gulp 中使用 [PostCSS](https://github.com/postcss/postcss) ⭐ 29,003 | 🐛 47 | 🌐 TypeScript | 📅 2027-01-01。
+* [gulp-changed](https://github.com/sindresorhus/gulp-changed) ⭐ 737 | 🐛 0 | 🌐 JavaScript | 📅 2025-10-07 - 通过比较源文件和生成文件来实现 Gulp 的增量编译。
 * [gulp-rename](https://github.com/hparra/gulp-rename) ⭐ 685 | 🐛 11 | 🌐 JavaScript | 📅 2025-07-16 - 让你很容易的重命名一些文件。
 * [gulp-if](https://github.com/robrich/gulp-if) ⭐ 644 | 🐛 9 | 🌐 JavaScript | 📅 2020-06-19 - 有条件的运行任务。
 * [gulp-gh-pages](https://github.com/shinnn/gulp-gh-pages) ⭐ 604 | 🐛 12 | 🌐 JavaScript | 📅 2019-12-14 - 使用 Gulp 自动部署内容到 GitHub pages。
 * [gulp-less](https://github.com/plus3network/gulp-less) ⭐ 557 | 🐛 9 | 🌐 JavaScript | 📅 2021-06-20 - LESS 编译插件。
 * [gulp-replace](https://github.com/lazd/gulp-replace) ⭐ 493 | 🐛 14 | 🌐 JavaScript | 📅 2022-12-17 - 一个字符串替换
 * [gulp-cached](https://github.com/contra/gulp-cached) ⭐ 451 | 🐛 9 | 🌐 JavaScript | 📅 2017-01-08 - 通过在内存中缓存文件和内容来实现 Gulp 的增量编译。
-* [gulp-imageisux](https://github.com/targetkiller/gulp-imageisux) ⭐ 376 | 🐛 17 | 🌐 JavaScript | 📅 2015-06-22 - [智图](http://zhitu.isux.us/) 的 Gulp 插件。
+* [gulp-imageisux](https://github.com/targetkiller/gulp-imageisux) ⭐ 375 | 🐛 17 | 🌐 JavaScript | 📅 2015-06-22 - [智图](http://zhitu.isux.us/) 的 Gulp 插件。
 * [gulp-newer](https://github.com/tschaub/gulp-newer) ⭐ 219 | 🐛 29 | 🌐 JavaScript | 📅 2020-11-26 - 同样通过比较源文件和生成文件来实现 Gulp 的增量编译。
 * [gulp-svg-symbols](https://github.com/Hiswe/gulp-svg-symbols) ⭐ 168 | 🐛 35 | 🌐 JavaScript | 📅 2023-01-03 - 转化 svg 为 symbols。
 * [gulp-remember](https://github.com/ahaurw01/gulp-remember) ⭐ 148 | 🐛 0 | 🌐 JavaScript | 📅 2018-05-14 - 同样在内存中缓存所有文件来实现 Gulp 的增量编译，和 gulp-cached 搭配使用效果更好。
@@ -315,12 +315,12 @@
 
 ## CSS 相关
 
-* [hamburgers](https://github.com/jonsuh/hamburgers) ⭐ 7,076 | 🐛 34 | 🌐 SCSS | 📅 2023-05-24 - 使用 CSS 制作的各种 hamburger 动画图标。
+* [hamburgers](https://github.com/jonsuh/hamburgers) ⭐ 7,066 | 🐛 34 | 🌐 SCSS | 📅 2023-05-24 - 使用 CSS 制作的各种 hamburger 动画图标。
 
 ## 其他
 
-* [pell](https://github.com/jaredreich/pell) ⭐ 12,041 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-12 - 非常轻量级且无依赖的 Web WYSIWYG（所见即所得）编辑器，能够轻松和 `Vue`、`React` 集成。
+* [pell](https://github.com/jaredreich/pell) ⭐ 12,031 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-12 - 非常轻量级且无依赖的 Web WYSIWYG（所见即所得）编辑器，能够轻松和 `Vue`、`React` 集成。
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
